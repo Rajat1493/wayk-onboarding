@@ -1,6 +1,6 @@
 # Wayk onboarding — React Native
 
-High-fidelity recreation of [Wayk](https://www.wayk.com)’s onboarding, built as an Aragon.ai take-home. The source of truth was the product Loom plus App Store screenshots — not a pixel-perfect 3D clone, but the full flow, copy, and the charts/chrome that actually sell the product.
+High-fidelity recreation of [Wayk](https://www.wayk.com)’s onboarding. The source of truth was the product Loom plus App Store screenshots — not a pixel-perfect 3D clone, but the full flow, copy, and the charts/chrome that actually sell the product.
 
 **Stack:** Expo SDK 57 · React Native 0.86 · TypeScript · `react-native-svg`
 
